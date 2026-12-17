@@ -20,7 +20,7 @@ export const LEGAL_PAGES = {
   "refund-policy": {
     "title": "Billing and Refund Policy",
     "intro": "Internet Cable N TV is operated by Fico Tech LLC, an independent reseller. We do not provide, install, or bill for any services.",
-    "body": "<h2>How Billing Works</h2><p>All billing is handled directly by the provider you choose.</p><h2>Refunds &amp; Billing Questions</h2><p>Since your provider handles all billing, refund requests, billing questions, or cancellations need to go directly to them. We cannot process refunds on a provider’s behalf.</p><h2>We’re Happy to Help Point You in the Right Direction</h2><p>If you are not sure who to contact at your provider, reach out: info@internetcablentv.com · (888) 238-0951</p><h2>Updates</h2><p>We may update this policy from time to time and will post changes here.</p>"
+    "body": "<h2>How Billing Works</h2><p>All billing is handled directly by the provider you choose.</p><h2>Refunds &amp; Billing Questions</h2><p>Since your provider handles all billing, refund requests, billing questions, or cancellations need to go directly to them. We cannot process refunds on a provider’s behalf.</p><h2>We’re Happy to Help Point You in the Right Direction</h2><p>If you are not sure who to contact at your provider, reach out: info@internetcablentv.com · (888) 851-4326</p><h2>Updates</h2><p>We may update this policy from time to time and will post changes here.</p>"
   },
   "disclaimer": {
     "title": "Disclaimer",
@@ -40,11 +40,11 @@ export const LEGAL_PAGES = {
   "tcpa-consent": {
     "title": "TCPA Consent",
     "intro": "When you submit a form on this site or call us, you agree to let Fico Tech LLC and our authorized partners contact you about home internet, fiber, wireless, and TV bundle options in your area.",
-    "body": "<h2>How We May Contact You</h2><p>Contact may come by phone call, text, prerecorded message, or automated technology. Message and data rates may apply. You do not have to agree to this to make a purchase.</p><h2>Opting Out</h2><p>You can opt out anytime by replying STOP to any text, emailing info@internetcablentv.com with “Opt Out” in the subject, or calling (888) 238-0951 and asking to be removed.</p><h2>Processing Time</h2><p>We will process opt-out requests within 10 business days.</p>"
+    "body": "<h2>How We May Contact You</h2><p>Contact may come by phone call, text, prerecorded message, or automated technology. Message and data rates may apply. You do not have to agree to this to make a purchase.</p><h2>Opting Out</h2><p>You can opt out anytime by replying STOP to any text, emailing info@internetcablentv.com with “Opt Out” in the subject, or calling (888) 851-4326 and asking to be removed.</p><h2>Processing Time</h2><p>We will process opt-out requests within 10 business days.</p>"
   },
   "do-not-sell-my-info": {
     "title": "Do Not Sell My Personal Information",
     "intro": "Fico Tech LLC does not sell personal information in the traditional sense. If you want to opt out of certain sharing used for cross-context behavioral advertising, contact us.",
-    "body": "<h2>Your Request</h2><p>Email info@internetcablentv.com with the subject line “Do Not Sell My Info Request,” or call (888) 238-0951. We will handle verified requests within 45 days.</p><h2>More Information</h2><p>For more on how we use your data, see our Privacy Policy.</p>"
+    "body": "<h2>Your Request</h2><p>Email info@internetcablentv.com with the subject line “Do Not Sell My Info Request,” or call (888) 851-4326. We will handle verified requests within 45 days.</p><h2>More Information</h2><p>For more on how we use your data, see our Privacy Policy.</p>"
   }
 };
