@@ -75,8 +75,8 @@ export default function Header() {
         <Link className="brand" href="/" aria-label={`${SITE.brandFull} home`} onClick={closeMenus}>
           <Image src="/assets/images/logo-mark.svg" width={42} height={42} alt="" priority />
           <span className="brand-text">
-            <strong>{SITE.brandFull}</strong>
-            <small>by {SITE.legalName}</small>
+            <strong>{SITE.brandFull} | {SITE.legalName}</strong>
+            <small>Independent Comparison Service</small>
           </span>
         </Link>
 
@@ -85,6 +85,7 @@ export default function Header() {
             Home
           </Link>
 
+          {pathname !== '/' && (
           <div className="nav-menu" data-providers-menu>
             <button
               type="button"
@@ -128,6 +129,7 @@ export default function Header() {
               </div>
             )}
           </div>
+          )}
 
           {NAV.filter((item) => item.href !== '/').map((item) => (
             <Link key={item.href} href={item.href} aria-current={isCurrent(item.href)}>
@@ -158,18 +160,22 @@ export default function Header() {
           Home
         </Link>
 
-        <p className="mobile-nav-heading">Providers</p>
-        {PROVIDERS.map((provider) => (
-          <Link
-            key={provider.href}
-            href={provider.href}
-            className="is-sub"
-            aria-current={isCurrent(provider.href)}
-            onClick={closeMenus}
-          >
-            {provider.name}
-          </Link>
-        ))}
+        {pathname !== '/' && (
+          <>
+            <p className="mobile-nav-heading">Providers</p>
+            {PROVIDERS.map((provider) => (
+              <Link
+                key={provider.href}
+                href={provider.href}
+                className="is-sub"
+                aria-current={isCurrent(provider.href)}
+                onClick={closeMenus}
+              >
+                {provider.name}
+              </Link>
+            ))}
+          </>
+        )}
 
         {NAV.filter((item) => item.href !== '/').map((item) => (
           <Link
