@@ -1,11 +1,11 @@
 export const SITE = {
-  brand: 'Top TV Internet Option',
-  brandFull: 'Top TV Internet Option',
+  brand: 'Internet Cable N TV',
+  brandFull: 'Internet Cable N TV',
   legalName: 'Fico Tech LLC',
-  domain: 'toptvinternetoption.com',
-  phoneDisplay: '(888) 871-1272',
-  phoneTel: '8888711272',
-  email: 'info@toptvinternetoption.com',
+  domain: 'internetcablentv.com',
+  phoneDisplay: '(888) 851-4326',
+  phoneTel: '8888514326',
+  email: 'info@internetcablentv.com',
   addressLine1: '1309 Coffeen Avenue STE 1200',
   addressLine2: 'Sheridan, WY 82801, US',
 
@@ -16,7 +16,7 @@ export const SITE = {
     return `${this.brandFull} (operated by ${this.legalName})`;
   },
 
-  topDisclaimer: `Top TV Internet Option is operated by Fico Tech LLC, an independent reseller. We do not provide, install, or bill for internet or TV services. All services are fulfilled and billed by licensed third-party providers.`,
+  topDisclaimer: `Internet Cable N TV is operated by Fico Tech LLC, an independent reseller. We do not provide, install, or bill for internet or TV services. All services are fulfilled and billed by licensed third-party providers.`,
 
   whyChooseIntro:
     'We help you compare internet and TV plans from leading and trusted providers available in your area.',
@@ -27,7 +27,7 @@ export const SITE = {
    * carrier.
    */
   providerStatusDisclaimer(providerName) {
-    return `Top TV Internet Option is an independent comparison service operated by ${this.legalName}. We do not provide ${providerName} customer service or manage ${providerName} accounts. All service support is handled directly by ${providerName}.`;
+    return `Internet Cable N TV is an independent comparison service operated by ${this.legalName}. We do not provide ${providerName} customer service or manage ${providerName} accounts. All service support is handled directly by ${providerName}.`;
   },
   providerHeaderDisclaimer(providerName) {
     return `${this.whyChooseIntro} ${this.providerStatusDisclaimer(providerName)}`;
@@ -36,15 +36,15 @@ export const SITE = {
     return `${providerName} and related marks are trademarks of their respective owners and are used here for identification and comparison only.`;
   },
 
-  preFooterDisclaimer: `Top TV Internet Option is operated by Fico Tech LLC, an independent marketing company that helps consumers explore internet, TV, and wireless service options. We do not own, operate, or provide telecommunications, internet, or TV services. All services advertised here are provided, installed, billed, and supported by licensed third-party providers, not by Fico Tech LLC. Our role is limited to marketing and helping consumers identify available options.`,
+  preFooterDisclaimer: `Internet Cable N TV is operated by Fico Tech LLC, an independent marketing company that helps consumers explore internet, TV, and wireless service options. We do not own, operate, or provide telecommunications, internet, or TV services. All services advertised here are provided, installed, billed, and supported by licensed third-party providers, not by Fico Tech LLC. Our role is limited to marketing and helping consumers identify available options.`,
 
-  footerBlurb: `Top TV Internet Option is operated by Fico Tech LLC, an independent reseller helping households compare internet, TV, and bundle options. We do not own or operate any network.`,
+  footerBlurb: `Internet Cable N TV is operated by Fico Tech LLC, an independent reseller helping households compare internet, TV, and bundle options. We do not own or operate any network.`,
 
-  comparePageDisclosure: `Top TV Internet Option (operated by Fico Tech LLC) is an independent comparison and referral service. We compare internet and TV plans available in your area. We do not sell or manage carrier accounts directly. We are not owned, operated, or controlled by any internet service provider (ISP) or carrier. For billing or existing account support, please contact your provider directly.`,
+  comparePageDisclosure: `Internet Cable N TV (operated by Fico Tech LLC) is an independent comparison and referral service. We compare internet and TV plans available in your area. We do not sell or manage carrier accounts directly. We are not owned, operated, or controlled by any internet service provider (ISP) or carrier. For billing or existing account support, please contact your provider directly.`,
 
-  connectPageDisclosure: `Top TV Internet Option (operated by Fico Tech LLC) is an independent comparison and referral service. We do not own or operate any internet network and do not provide carrier account support. For billing, outages, or technical issues with an existing service, contact your provider through their official channels.`,
+  connectPageDisclosure: `Internet Cable N TV (operated by Fico Tech LLC) is an independent comparison and referral service. We do not own or operate any internet network and do not provide carrier account support. For billing, outages, or technical issues with an existing service, contact your provider through their official channels.`,
 
-  consentCopy: `By checking this box, I agree to receive calls, texts, and emails — including by autodialer or prerecorded message — about service options from Top TV Internet Option (operated by Fico Tech LLC), providers, and marketing partners. Consent is not required to purchase. Message and data rates may apply. Reply STOP to opt out at any time.`,
+  consentCopy: `By checking this box, I agree to receive calls, texts, and emails — including by autodialer or prerecorded message — about service options from Internet Cable N TV (operated by Fico Tech LLC), providers, and marketing partners. Consent is not required to purchase. Message and data rates may apply. Reply STOP to opt out at any time.`,
 };
 
 /** Powers the Providers dropdown, the footer, and the sitemap. */
