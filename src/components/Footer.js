@@ -28,7 +28,11 @@ export default function Footer() {
         <div className="footer-col">
           <h3>Explore</h3>
           <ul>
-            {FOOTER_EXPLORE.map((item) => (
+            {FOOTER_EXPLORE.filter(
+              (item) =>
+                pathname !== '/' ||
+                (item.href !== '/spectrum-plans' && item.href !== '/xfinity-plans')
+            ).map((item) => (
               <li key={`${item.name}-${item.href}`}>
                 <Link href={item.href}>{item.name}</Link>
               </li>
