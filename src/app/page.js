@@ -97,29 +97,6 @@ const FAQS = [
   },
 ];
 
-const GUIDE_TOPICS = [
-  {
-    tag: 'Technology',
-    title: 'Fiber vs. Broadband vs. Fixed Wireless',
-    body: 'Fiber-optic lines offer the fastest symmetrical upload and download speeds where built out. Coaxial broadband reaches the widest range of metro and suburban homes with speeds up to 1 Gbps. Fixed wireless and 5G home internet offer quick self-setup where wired lines are limited.',
-  },
-  {
-    tag: 'Speeds',
-    title: 'How Much Internet Speed Do You Need?',
-    body: 'Households with 1–3 people streaming HD video and browsing typically do well on 100–300 Mbps. Larger families with remote workers, 4K TVs, and online gaming usually benefit from 500 Mbps to 1 Gbps for consistent multi-device performance.',
-  },
-  {
-    tag: 'Pricing',
-    title: 'Promotional Rates, Equipment & Fees',
-    body: 'Before enrolling in any plan, review how long the promotional rate lasts, what the standard rate becomes afterward, whether a modem or WiFi router is included, and whether AutoPay or paperless billing discounts apply.',
-  },
-  {
-    tag: 'Bundles',
-    title: 'When Internet + TV Bundles Make Sense',
-    body: 'Combining home internet with live TV or mobile lines can simplify monthly billing and unlock multi-service discounts — though standalone internet paired with streaming apps may cost less for cord-cutters.',
-  },
-];
-
 export default function HomePage() {
   const phone = getHousePhone();
 
@@ -133,15 +110,12 @@ export default function HomePage() {
         <div className="hero-inner">
           <div className="hero-brand">
             <Image src="/assets/images/logo-mark.svg" width={48} height={48} alt="" priority />
-            <span>Internet Plans</span>
+            <span>{SITE.brandFull}</span>
           </div>
-          <h1>
-            {SITE.brandFull}, operated by {SITE.legalName}
-          </h1>
+          <h1>Find a plan that fits your street — not a national average.</h1>
           <p>
-            We help customers compare available internet, TV, and wireless service options. We are
-            an independent marketing and customer support company. Services are provided by licensed
-            third-party providers.
+            We compare internet, TV, and bundles available at your address, then connect you with
+            the provider that matches.
           </p>
           <div className="hero-cta">
             <a className="btn btn-primary" href={`tel:${phone.tel}`}>
@@ -150,33 +124,6 @@ export default function HomePage() {
             <Link className="btn btn-ghost" href="/contact-us-to-compare">
               Contact us to compare
             </Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="section" id="guide">
-        <div className="wrap">
-          <div className="section-head">
-            <p className="eyebrow">Buyer&apos;s guide</p>
-            <h2>What to know before choosing a home internet plan</h2>
-            <p>
-              Understanding connection types, speed tiers, and promotional terms makes it easier to
-              choose the right service for your household.
-            </p>
-          </div>
-          <div className="services-list">
-            {GUIDE_TOPICS.map((topic, index) => (
-              <Reveal
-                as="article"
-                key={topic.title}
-                className="service-row"
-                delay={Math.min(index, 3) * 70}
-              >
-                <div className="service-tag">{topic.tag}</div>
-                <h3>{topic.title}</h3>
-                <p>{topic.body}</p>
-              </Reveal>
-            ))}
           </div>
         </div>
       </section>
