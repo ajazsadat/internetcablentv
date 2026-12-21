@@ -6,7 +6,7 @@ export const SITE = {
   phoneDisplay: '(888) 871-1272',
   phoneTel: '8888711272',
   email: 'info@toptvinternetoption.com',
-  addressLine1: '1309 Coffeen Avenue STE 1200',
+  addressLine1: '30 N Gould St Ste R',
   addressLine2: 'Sheridan, WY 82801, US',
 
   get addressOneLine() {
