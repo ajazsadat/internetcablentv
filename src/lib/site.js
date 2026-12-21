@@ -2,11 +2,11 @@ export const SITE = {
   brand: 'Internet Cable N TV',
   brandFull: 'Internet Cable N TV',
   legalName: 'Fico Tech LLC',
-  domain: 'internetcablentv.com',
-  phoneDisplay: '(888) 851-4326',
-  phoneTel: '8888514326',
-  email: 'info@internetcablentv.com',
-  addressLine1: '1309 Coffeen Avenue STE 1200',
+  domain: 'toptvinternetoption.com',
+  phoneDisplay: '(888) 871-1272',
+  phoneTel: '8888711272',
+  email: 'info@toptvinternetoption.com',
+  addressLine1: '30 N Gould St Ste R',
   addressLine2: 'Sheridan, WY 82801, US',
 
   get addressOneLine() {
