@@ -7,7 +7,7 @@ Next.js (App Router, JavaScript) — deploys to Vercel with zero config.
 ## Brand
 
 - Organization: Fico Tech LLC
-- Address: 30 N Gould St Ste R, Sheridan, WY 82801, US
+- Address: 1309 Coffeen Avenue STE 1200, Sheridan, WY 82801, US
 - Email: info@internetcablentv.com
 - Phone: (888) 851-4326
 - Colors: navy `#0B1F2A`, teal `#1AA6A0`, ember `#E85D04`
